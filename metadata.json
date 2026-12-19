@@ -1,0 +1,6 @@
+{
+  "name": "The Case for Us",
+  "description": "An editorial love letter, honest case, and interactive date proposal prepared expressly for you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
